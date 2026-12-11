@@ -1,13 +1,13 @@
-<nav class="admin-sidebar">
+<nav class="admin-sidebar" style="border-radius: 0px 0px 0px 0px;">
   <!-- Sidebar Header / Logo -->
   <div class="sidebar-header">
     <div class="sidebar-logo">
       <div class="sidebar-logo-icon">
-        <i class="fas fa-graduation-cap"></i>
+        <img src="https://imgur.com/oEpwoHA.png" alt="Logo" class="sidebar-logo-img" style="width: 100px; background: none;">
       </div>
       <div class="sidebar-logo-text">
-        <h1>AL-WAFA SCHOOL</h1>
-        <p>Admin Dashboard</p>
+        <h1 style="font-size: 1.25rem;">AL-WAFA SCHOOL </h1>
+        <p style="font-size: 0.65rem;">Admin Dashboard</p>
       </div>
     </div>
   </div>
@@ -22,7 +22,7 @@
         href="{% url 'dashboard' %}"
         class="sidebar-nav-item {% if request.resolver_match.url_name == 'dashboard' %}active{% endif %}"
       >
-        <i class="fas fa-home"></i>
+        <i class="fa-solid fa-house"></i>
         <span>Dashboard</span>
       </a>
 

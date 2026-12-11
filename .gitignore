@@ -53,3 +53,6 @@ yarn.lock
 # WhatsApp Session (cache besar tidak perlu di-commit)
 Wa-gateaway/sesi_wa/
 Wa-gateaway/.wwebjs_cache/
+# Virtual env
+.venv/
+absenenv/

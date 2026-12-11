@@ -1,4 +1,5 @@
 {% extends 'base.html' %} {% load static %} {% block title %}Dashboard Admin - Absensi Al Wafa{% endblock %} {% block page_title %}Overview{% endblock %} {% block page_subtitle %}Selamat datang kembali, Admin{% endblock %} {% block content %}
+<link rel="stylesheet" href="{% static 'css/admin.css' %}">
 <!-- Stats Cards -->
 <div class="stats-grid">
   <!-- Total Siswa -->
@@ -42,7 +43,7 @@
     <a
       href="{% url 'riwayat_absensi' %}"
       class="btn btn-outline"
-      style="padding: 0.5rem 1rem; font-size: 0.8rem"
+      style="padding: 0.5rem 1rem; font-size: 0.8rem;"
     >
       Lihat Semua
     </a>

@@ -6,6 +6,9 @@
     - Apache
     - MySQL
 2. Pada terminal vscode ketik
+    cd ..
+    cd D:\Projek\absensiDigital\Wa-gateaway
+    lalu    
     .\.venv\Scripts\activate
     pastikan sudah bisa dan terdapat tulisan (.venv)
 3. ketik
@@ -24,3 +27,18 @@
 (Use `node --trace-deprecation ...` to show where the warning was created)
 Gateway ready on port 3001
 BIARKAN SAJA SAMPAI KELUAR SEPERTI INI: ✅ GATEWAY AKTIF!
+
+# Sistem Absensi Digital Skomda
+
+Sistem absensi ini menggunakan Django (Backend) dan Node.js (WA Gateway).
+
+## Cara Menjalankan:
+1. Clone repository ini.
+2. Install Python dependencies: `pip install -r requirements.txt`.
+3. Jalankan Migrasi: `python manage.py migrate`.
+4. Masuk ke folder `Wa-gateaway`, jalankan `npm install`.
+5. Jalankan server Django: `python manage.py runserver`.
+6. Jalankan server WA: `node server.js` (Scan QR).
+
+## Catatan:
+Pastikan Google Chrome sudah terpasang untuk pengiriman pesan WhatsApp.

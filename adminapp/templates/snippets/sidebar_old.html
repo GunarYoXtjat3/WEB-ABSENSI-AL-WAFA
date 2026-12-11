@@ -1,10 +1,13 @@
+<div class="dashboard">
+  <div class="rectangle">
 <nav
   class="bg-white shadow-xl w-full md:w-64 flex-shrink-0 md:fixed md:h-full z-10 border-r border-gray-200"
 >
+<link rel="stylesheet" href="{% static 'css/admin.css' %}">
   <div class="p-6 border-b border-gray-200 bg-gray-50">
     <h1 class="text-2xl font-bold text-gray-800 flex items-center">
-      <i class="fas fa-school mr-3 text-blue-600"></i>
-      AL - WAFA
+       <img src="https://imgur.com/oEpwoHA.png" alt="Logo-alwafa">
+      AL-WAFA SCHOOL
     </h1>
     <p class="text-xs text-gray-500 mt-1 ml-9 font-medium">ADMIN DASHBOARD</p>
   </div>
@@ -18,7 +21,7 @@
           class="flex items-center p-3 rounded-lg group {% if request.resolver_match.url_name == 'dashboard' %}text-blue-700 bg-blue-50 font-bold{% else %}text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors font-medium{% endif %}"
         >
           <i
-            class="fas fa-home w-6 h-6 mr-2 {% if request.resolver_match.url_name == 'dashboard' %}text-blue-500{% else %}text-gray-400 group-hover:text-blue-500{% endif %}"
+            class="fa-solid fa-house w-6 h-6 mr-2 {% if request.resolver_match.url_name == 'dashboard' %}text-blue-500{% else %}text-gray-400 group-hover:text-blue-500{% endif %}"
           ></i>
           <span>Dashboard</span>
         </a>
@@ -100,3 +103,5 @@
     </ul>
   </div>
 </nav>
+</div>
+</div>
